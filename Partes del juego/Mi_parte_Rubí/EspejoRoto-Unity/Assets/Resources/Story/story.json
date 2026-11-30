@@ -1,0 +1,1466 @@
+{
+ "scenes": [
+  {
+   "id": "start",
+   "bg": "pueblo",
+   "chapter": "CAPÍTULO 1 · EL ASESINATO",
+   "clue": "",
+   "end": "",
+   "next": "",
+   "mood": 0,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "N",
+     "text": "Se reportó un asesinato a las afueras de la ciudad, cerca de las montañas, en una de las cabañas, aproximadamente a las 15:00 pm, perteneciente a un hombre adulto, cuyo cuerpo fue encontrado por su propio hijo."
+    },
+    {
+     "who": "N",
+     "text": "Ahora debes ir al lugar de los hechos, para averiguar qué sucedió. Busca al hijo del difunto y habla con él para averiguar cómo sucedieron los hechos."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Dar click e ir al lugar de los hechos",
+     "next": "escena"
+    }
+   ]
+  },
+  {
+   "id": "escena",
+   "bg": "cabana",
+   "chapter": "",
+   "clue": "",
+   "end": "",
+   "next": "forense",
+   "mood": 0,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "N",
+     "text": "YA EN LA ESCENA DEL CRIMEN"
+    },
+    {
+     "who": "N",
+     "text": "Ves a Douglas que habla con un oficial y te acercas a él. (Toca al personaje para ver su ficha.)"
+    },
+    {
+     "who": "D",
+     "text": "Supongo que usted es el inspector que llevará el caso de mi padre, un gusto, mi nombre es Carlton Douglas."
+    },
+    {
+     "who": "T",
+     "text": "Sí, soy {n}. Lamento mucho su situación, estoy aquí para investigar lo sucedido, espero contar con su apoyo."
+    },
+    {
+     "who": "D",
+     "text": "Por supuesto, aunque no sé si yo sea de mucha ayuda."
+    },
+    {
+     "who": "T",
+     "text": "No se preocupe, cualquier cosa es de ayuda en estos casos. Mañana por la mañana podría usted pasar a verme, estaré en las salas de investigación."
+    },
+    {
+     "who": "D",
+     "text": "Claro inspector, hasta mañana."
+    },
+    {
+     "who": "N",
+     "text": "Douglas se fue y tú te quedaste a supervisar. Aparentemente no había nada extraño, no parecía una escena de crimen, no había huellas, manchas de sangre, armas blancas, nada, solo un hombre sin vida dentro de una cabaña."
+    },
+    {
+     "who": "N",
+     "text": "Decidiste irte."
+    }
+   ],
+   "choices": []
+  },
+  {
+   "id": "forense",
+   "bg": "sala",
+   "chapter": "",
+   "clue": "Informe forense: murió de «ataque cardiaco», pero hay pequeñas marcas en el cuello.",
+   "end": "",
+   "next": "interro",
+   "mood": 0,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "N",
+     "text": "A la mañana siguiente, cuando llegas a tu oficina, en el escritorio ves un expediente con la información forense del difunto y lo abres. Dicho expediente decía:"
+    },
+    {
+     "who": "F",
+     "text": "INFORME FORENSE::Expediente: 54862\nNombre del paciente: xxx Douglas\nEdad: 59 años\nGénero: Hombre\nHora de muerte: Entre las 13:00 y 14:00 de la tarde.\nFecha de muerte: 12 de abril 1990\nDescripción del cuerpo: El cuerpo se hallaba sin heridas de arma blanca, cortadas o golpes.\nCausa del fallecimiento: Ataque cardiaco.\nManera de muerte: Fue encontrado sin vida en su silla, con la boca abierta y los ojos abiertos, con las manos caídas.\nEl resultado de la autopsia arroja que murió de causas naturales debido a un infarto; sin embargo, al no haber presentado estos síntomas antes, se deduce que fue repentino y, al no tener medicamento, murió.\nHeridas externas: Es un poco raro, pero se observan pequeñas marcas en el cuello.\n\nEscrito por: Departamento forense · Dirigido al inspector encargado\n[[firma]]\nFirma del forense"
+    },
+    {
+     "who": "N",
+     "text": "Cerraste el informe y comenzaste a dudar, porque decía que había pequeñas marcas en el cuello si había sido muerte natural. Te quedaste un momento pensando hasta que te acordaste de que vendría el hijo del difunto a verte, por lo que te fuiste a la sala de interrogatorios."
+    }
+   ],
+   "choices": []
+  },
+  {
+   "id": "interro",
+   "bg": "sala",
+   "chapter": "",
+   "clue": "",
+   "end": "",
+   "next": "",
+   "mood": 0,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "N",
+     "text": "Una vez en la sala de interrogación viste a Douglas justo en la puerta y él se acercó a ti."
+    },
+    {
+     "who": "D",
+     "text": "Inspector {n}, supongo que estoy aquí para hacer mi declaración de qué es lo que vi, ¿no es así?"
+    },
+    {
+     "who": "N",
+     "text": "(Se te hizo raro que él te saludara con mucho entusiasmo, tomando en cuenta el proceso por el que estaba pasando.)"
+    },
+    {
+     "who": "T",
+     "text": "Así es, entremos."
+    },
+    {
+     "who": "N",
+     "text": "Una vez dentro, Douglas habló, pero esta vez cambió su tono de voz, parecía más... consciente."
+    },
+    {
+     "who": "D",
+     "text": "Adelante, puedes preguntar lo que quieras, te diré todo lo que vi... yo, también quiero que mi padre descanse tranquilo."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Preguntarle a Douglas qué es lo que vio",
+     "next": "vio"
+    },
+    {
+     "label": "Preguntarle primero cómo se encuentra",
+     "next": "como"
+    }
+   ]
+  },
+  {
+   "id": "vio",
+   "bg": "sala",
+   "chapter": "",
+   "clue": "",
+   "end": "",
+   "next": "",
+   "mood": 0,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "T",
+     "text": "¿Qué es lo que viste cuando llegaste?"
+    },
+    {
+     "who": "D",
+     "text": "El día de hoy estaba muy feliz porque vería a mi padre después de mucho tiempo. Hace algunos años me mudé de casa para ser más independiente y por mi trabajo no había podido visitar a mi familia en mucho tiempo, hasta hace unos días que mi padre me llamó porque quería mostrarme cómo había remodelado nuestra cabaña. Me sentí muy conmovido porque él sonaba muy entusiasmado, así que no pude negarme y pedí permiso en mi trabajo para verlo."
+    },
+    {
+     "who": "D",
+     "text": "Tomé las llaves de mi auto y salí de casa, manejé durante un rato hasta llegar a la cabaña. Cuando llegué grité desde afuera esperando a que mi padre saliera, pero no fue así; me acerqué lentamente y me encontré con la puerta abierta. Cuando entré vi a mi padre sentado, me acerqué a él y le hablé pero no respondió. Cuando ya estaba frente a él me di cuenta de que sí era él, pero no se movía, ya no respiraba, él estaba... estaba... muerto. Discúlpeme por favor, pero fue una impresión fuerte para mí... yo... necesito salir y tomar aire para procesarlo."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Permitirle salir un momento",
+     "next": "salir"
+    },
+    {
+     "label": "Seguir preguntando",
+     "next": "seguir"
+    }
+   ]
+  },
+  {
+   "id": "salir",
+   "bg": "sala",
+   "chapter": "",
+   "clue": "",
+   "end": "",
+   "next": "semana",
+   "mood": 0,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "T",
+     "text": "Puedes salir un momento si gustas, creo que con lo que me contaste es suficiente, al menos por ahora... ya puedes irte."
+    },
+    {
+     "who": "D",
+     "text": "Gracias inspector, nos vemos. Espero que mi declaración le sirva."
+    }
+   ],
+   "choices": []
+  },
+  {
+   "id": "seguir",
+   "bg": "sala",
+   "chapter": "",
+   "clue": "",
+   "end": "",
+   "next": "semana",
+   "mood": 0,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "T",
+     "text": "Claro, pero antes dime, ¿no hay nada más que hayas visto? No sé, alguien salir de la cabaña, algún ruido sospechoso, una carta, o alguien que haya amenazado a tu padre y él te lo dijera."
+    },
+    {
+     "who": "D",
+     "text": "No... solo la puerta abierta. Cuando entré, él estaba ahí, sin vida, no vi nada más. En cuanto a enemigos, mi padre no me hablaba mucho de sus negocios, pero sí sé que él no era alguien que se hacía de enemigos, más bien todo lo contrario, tenía varias personas que lo querían y admiraban, incluyéndome a mí."
+    },
+    {
+     "who": "T",
+     "text": "Está bien, creo que con eso es suficiente. Si más adelante requiero tu ayuda, te contactaré."
+    },
+    {
+     "who": "D",
+     "text": "Claro inspector, cualquier cosa en la que pueda ayudarle, estaré a sus órdenes."
+    }
+   ],
+   "choices": []
+  },
+  {
+   "id": "como",
+   "bg": "sala",
+   "chapter": "",
+   "clue": "",
+   "end": "",
+   "next": "",
+   "mood": 0,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "T",
+     "text": "¿Te encuentras bien?"
+    },
+    {
+     "who": "D",
+     "text": "Pues no puedo decir que bien, pero tampoco que no. Me encuentro en un estado de shock, no sé cómo decirlo, aún no proceso cómo es que mi padre se murió; apenas hablamos hace dos días y hoy... él... ya no está."
+    },
+    {
+     "who": "T",
+     "text": "Lo lamento mucho, es una verdadera tragedia, pero debo preguntarte, ¿qué es lo que viste?"
+    },
+    {
+     "who": "D",
+     "text": "El día de hoy estaba muy feliz porque vería a mi padre después de mucho tiempo. Hace algunos años me mudé de casa para ser más independiente y por mi trabajo no había podido visitar a mi familia en mucho tiempo, hasta hace unos días que mi padre me llamó porque quería mostrarme cómo había remodelado nuestra cabaña. Me sentí muy conmovido porque él sonaba muy entusiasmado, así que no pude negarme y pedí permiso en mi trabajo para verlo."
+    },
+    {
+     "who": "D",
+     "text": "Tomé las llaves de mi auto y salí de casa, manejé durante un rato hasta llegar a la cabaña. Cuando llegué grité desde afuera esperando a que mi padre saliera, pero no fue así; me acerqué lentamente y me encontré con la puerta abierta. Cuando entré vi a mi padre sentado, me acerqué a él y le hablé pero no respondió. Cuando ya estaba frente a él me di cuenta de que sí era él, pero no se movía, ya no respiraba, él estaba... estaba... muerto. Discúlpeme por favor, pero fue una impresión fuerte para mí... yo... necesito salir y tomar aire para procesarlo."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Opción única: continuar",
+     "next": "unica"
+    }
+   ]
+  },
+  {
+   "id": "unica",
+   "bg": "sala",
+   "chapter": "",
+   "clue": "",
+   "end": "",
+   "next": "semana",
+   "mood": 0,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "T",
+     "text": "Veo que sigue siendo impactante para ti, supongo que podemos dejarlo hasta aquí. Gracias por venir a declarar hoy, si necesito que vengas otra vez o tenga noticias te contactaré."
+    },
+    {
+     "who": "D",
+     "text": "Está bien inspector, no dude en llamarme si encuentra algo."
+    }
+   ],
+   "choices": []
+  },
+  {
+   "id": "semana",
+   "bg": "sala",
+   "chapter": "",
+   "clue": "",
+   "end": "",
+   "next": "cafe",
+   "mood": 0,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "N",
+     "text": "Cuando Douglas se fue, te sentiste un poco de pena por él y sentías en ti que debías encontrar la verdad. Sabías que, después de leer el archivo de la muerte de su padre, había algo que no cuadraba con la situación: cómo alguien que tenía una vida tan buena, que se llevaba con su familia, podría morir así. Se había dado a conocer que la causa de muerte había sido un infarto, pero esa nota que decía de las marcas te dejaba mucho que pensar."
+    },
+    {
+     "who": "N",
+     "text": "Te quedas pensando y comienzas a armar tu espacio de investigación, con fotos y documentos de su familia, amigos y personas con las que trabajaba su padre... Aparentemente no había nada raro, pero como que algo no cuadra. Estuviste investigando durante una semana y no hallaste nada raro, tal vez eran suposiciones tuyas de encontrar siempre un pelo en la sopa, hasta que recibiste un mensaje con el nombre de Douglas."
+    },
+    {
+     "who": "D",
+     "text": "Inspector, lamento ser inoportuno tan temprano, pero creo que encontré algo. ¿Podría venir al café a las 10:00 am? Se lo agradecería mucho."
+    },
+    {
+     "who": "N",
+     "text": "Cuando sentías todo perdido, el mensaje de Douglas reanimó tu instinto de detective, así que tomaste tu gabardina y te dirigiste al café que te dijo."
+    }
+   ],
+   "choices": []
+  },
+  {
+   "id": "cafe",
+   "bg": "cafe",
+   "chapter": "",
+   "clue": "",
+   "end": "",
+   "next": "adn1",
+   "mood": 0,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "N",
+     "text": "Cuando entraste al café observaste alrededor hasta que viste a Douglas y te acercaste a él."
+    },
+    {
+     "who": "D",
+     "text": "Inspector, un gusto, puedes sentarte."
+    },
+    {
+     "who": "N",
+     "text": "Te sentaste y una vez sentado preguntaste."
+    },
+    {
+     "who": "T",
+     "text": "Y dime, ¿qué es eso que querías decirme?"
+    },
+    {
+     "who": "D",
+     "text": "Verá inspector, esto puede ser difícil de creer pero... soñé a mi padre, él no murió de causa natural, a él lo asesinaron."
+    },
+    {
+     "who": "T",
+     "text": "¿De qué hablas?"
+    },
+    {
+     "who": "D",
+     "text": "Sí, estoy casi seguro, él quiere que se sepa la verdad, inspector, usted tiene que investigar más a fondo, su muerte no se debe quedar así."
+    },
+    {
+     "who": "T",
+     "text": "Douglas, entiendo lo que dice, pero es muy normal en los familiares de personas fallecidas que su difunto se les revele, pero eso no significa que lo que les diga o pase en sus sueños sea real."
+    },
+    {
+     "who": "D",
+     "text": "Entonces, ¿usted cerrará el caso así sin más, sin investigar más?"
+    },
+    {
+     "who": "N",
+     "text": "Douglas se veía tan afectado que en vez de cerrar el caso decidiste buscar más a fondo, tal vez había algo que no habías notado."
+    },
+    {
+     "who": "T",
+     "text": "Ahora que lo dice, también he pensado que algo no cuadra, por eso he decidido seguir investigando."
+    },
+    {
+     "who": "N",
+     "text": "Cuando dijiste que no cerrarías el caso, Douglas te miró distinto, como si te analizara el porqué no retrocediste, incluso como si le molestara tu respuesta, pero de inmediato, cuando te le quedaste viendo, te lanzó una pequeña sonrisa y te agradeció para después levantarse y marcharse. Tú solo escuchaste el sonido de la puerta de la cafetería cerrarse, y te quedaste pensando."
+    }
+   ],
+   "choices": []
+  },
+  {
+   "id": "adn1",
+   "bg": "sala",
+   "chapter": "",
+   "clue": "ADN ajeno bajo las uñas de la víctima: no pertenece a él.",
+   "end": "",
+   "next": "c2a",
+   "mood": 0,
+   "noI": 0,
+   "tic": 1,
+   "lines": [
+    {
+     "who": "N",
+     "text": "Ya había pasado un mes y seguías sin encontrar una pista, no había nada que demostrara que fuera homicidio, pero eso de las marcas seguía rondando por tu cabeza. Hasta que un día encontraste algo importante: un archivo forense nuevo que decía que encontraron algo en el cuerpo."
+    },
+    {
+     "who": "F",
+     "text": "REGISTRO FORENSE::Hemos hallado un ADN en las uñas del cadáver que no pertenece al de él. Por ahora desconocemos al dueño del ADN, pero en cuanto tengamos los resultados se los haremos llegar."
+    },
+    {
+     "who": "N",
+     "text": "El archivo no solo confirma tus sospechas, sino que revela un detalle imposible o una conexión personal."
+    },
+    {
+     "who": "N",
+     "text": "La pantalla se funde a negro con el sonido de un tic-tac de un reloj, dando a entender que ha comenzado el juego para ti."
+    },
+    {
+     "who": "N",
+     "text": "«No era un homicidio común. Y quienquiera que le haya hecho esto, sabía exactamente cómo borrar sus huellas... hasta ahora.»"
+    }
+   ],
+   "choices": []
+  },
+  {
+   "id": "c2a",
+   "bg": "pueblo",
+   "chapter": "CAPÍTULO 2 · CONOCIENDO A ALINA",
+   "clue": "",
+   "end": "",
+   "next": "mont",
+   "mood": 0,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "N",
+     "text": "Había pasado un mes desde la muerte del padre de Douglas y tú seguías investigando, con una nueva pista que había surgido, aunque para tu año, sacar esas pruebas era cosa de esperar varios meses. Primero tenía que pasar por una espera en el laboratorio y después por más pruebas. Aun así no perdiste la fe y seguías recabando información por todos lados."
+    },
+    {
+     "who": "N",
+     "text": "La familia de la víctima se encontraba tratando de seguir adelante, aunque la viuda aún se notaba muy decaída. Por su parte, Douglas había vuelto a su trabajo, solo que se había mudado con su madre para no dejarla sola."
+    },
+    {
+     "who": "N",
+     "text": "Con el tiempo te fuiste haciendo cercano a Douglas, que en cuanto te llegó la información de que no era muerte natural sino asesinato, en vez de decírselo primero a su madre, lo llamaste y se lo dijiste a él. Había veces que él se notaba distinto, como indiferente, como si la muerte de su padre no le hubiera afectado en nada; en ciertas ocasiones, cuando lo veías por el pueblo, lo notabas muy feliz o simplemente despreocupado."
+    },
+    {
+     "who": "N",
+     "text": "Te dio un poco de intriga, pero al mismo tiempo pensaste que solo era tu imaginación. Después de todo, cada persona vive el duelo de manera distinta y él tenía que seguir con su vida. Es por eso que el día de hoy, cuando te canceló su cita programada de todos los martes para ir a las montañas, no te pareció nada extraño y simplemente pasaron la reunión para la siguiente semana."
+    }
+   ],
+   "choices": []
+  },
+  {
+   "id": "mont",
+   "bg": "sdia",
+   "chapter": "",
+   "clue": "",
+   "end": "",
+   "next": "primo",
+   "mood": 0,
+   "noI": 1,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "N",
+     "text": "EN LAS MONTAÑAS"
+    },
+    {
+     "who": "N",
+     "text": "Douglas había ido a la cabaña de su padre a despejarse, por lo que decidió subir a las montañas, tal vez para encontrar algo. Aunque ya había pasado tiempo, Douglas todavía tenía la esperanza, así que tomó el atajo por un sendero que conocía; por ahí no pasaba nadie y era más tranquilo."
+    },
+    {
+     "who": "N",
+     "text": "Caminó por un rato, pero antes de llegar a la cima vio a una chica tomando una fotografía del paisaje. Se le hizo raro, ya que en los años que había caminado por ahí jamás había visto a alguien. Se acercó a la chica y le preguntó si estaba perdida. Entonces ella se giró hacia él..."
+    },
+    {
+     "who": "X",
+     "text": "Hola, no, no estoy perdida, me gusta tomar este sendero cada que vengo porque es más tranquilo, hay menos ruido, sabes. ¿Tú también caminas por aquí?"
+    },
+    {
+     "who": "D",
+     "text": "Así es, aunque... jamás te había visto, más bien jamás había visto a nadie caminar por este sendero, hasta creí que solo yo lo había descubierto."
+    },
+    {
+     "who": "X",
+     "text": "Pues creo que no fuiste el primero, hace años que lo descubrí cuando era joven."
+    },
+    {
+     "who": "D",
+     "text": "Igual sucede conmigo, venía aquí con mi padre, dejábamos las cosas en nuestra cabaña y subíamos las montañas, solo que un día me perdí y encontré este sendero."
+    },
+    {
+     "who": "X",
+     "text": "Oh, eso es interesante, yo también tengo una cabaña cerca. ¿Te gusta hacer hike?"
+    },
+    {
+     "who": "D",
+     "text": "Senderismo, yo... nunca he subido tan alto y solo en ocasiones cuando tengo tiempo."
+    },
+    {
+     "who": "X",
+     "text": "Ok, suena genial. Mm... lo olvidé, soy Alina y me encanta hacer hike."
+    },
+    {
+     "who": "D",
+     "text": "Oh Alina, qué bonito nombre. Yo soy Douglas, Carlton Douglas, ¿te parece si subimos juntos?"
+    },
+    {
+     "who": "A",
+     "text": "Claro, siempre es bueno tener compañía."
+    },
+    {
+     "who": "N",
+     "text": "Alina y Douglas subieron juntos hasta la cima de la montaña y se sentaron a contemplar el paisaje, hablaron un poco de sus vidas y conectaron entre ellos, por lo que Douglas le contó sobre la muerte de su padre, del sueño que tuvo y que ahora se encontraba investigando el asesinato. Esto último conmovió mucho a Alina, quien no solo le ofreció su amistad, sino también su ayuda con la investigación."
+    },
+    {
+     "who": "N",
+     "text": "Ella dijo que tenía un primo que era inspector y que él les podría ayudar, pero Douglas dijo que ya había un inspector muy bueno investigando el caso. De cualquier forma, le agradeció y pidió su número, ya que la oferta de ser amigos no la rechazaría y tal vez podrían verse en otro momento."
+    },
+    {
+     "who": "N",
+     "text": "Bajaron por el sendero y se despidieron, no sin antes quedar de verse en el café del pueblo en otro momento."
+    }
+   ],
+   "choices": []
+  },
+  {
+   "id": "primo",
+   "bg": "cafe",
+   "chapter": "",
+   "clue": "",
+   "end": "",
+   "next": "sobre",
+   "mood": 0,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "N",
+     "text": "Cuando llegó la siguiente semana, Douglas quedó de verse contigo. Cuando llegaron al café platicaron sobre el caso e información reunida y, cuando iban saliendo, se encontraron con Alina."
+    },
+    {
+     "who": "A",
+     "text": "¿Primo? ¿Douglas?"
+    },
+    {
+     "who": "N",
+     "text": "No te sorprendiste de verla, sino de que conociera a Douglas."
+    },
+    {
+     "who": "T",
+     "text": "¿Ustedes se conocen?"
+    },
+    {
+     "who": "A",
+     "text": "Sí, nos conocimos en las montañas. Es increíble que tú seas el que lleve este caso, justo ese día te recomendé con Douglas sin saber."
+    },
+    {
+     "who": "T",
+     "text": "Qué casualidad, no sabía que habías llegado al pueblo, Alina."
+    },
+    {
+     "who": "T",
+     "text": "Debo irme, tengo que arreglar unos archivos. Nos vemos."
+    }
+   ],
+   "choices": []
+  },
+  {
+   "id": "sobre",
+   "bg": "sala",
+   "chapter": "",
+   "clue": "",
+   "end": "",
+   "next": "",
+   "mood": 0,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "N",
+     "text": "Te fuiste del lugar un poco sorprendido, pero lo más importante fue lo que encontraste al llegar a tu oficina. En tu escritorio había un sobre que decía: «CONFIDENCIAL». Al parecer era la prueba de ADN que habías mandado a hacer, así que lo abriste."
+    },
+    {
+     "who": "F",
+     "text": "DEPARTAMENTO DE INVESTIGACIÓN::Inspector encargado: de parte del servicio de investigación le hacemos saber que hemos recibido sus pruebas para detectar un posible homicidio. Sin embargo, debo avisarle que tardarán 5 meses en revelarse ya que el proceso es muy tardado. Aunque si usted tuviera un sospechoso, podría mandar una muestra de ADN de este mismo y podrían estar en una semana. Quedo al pendiente de su respuesta."
+    },
+    {
+     "who": "N",
+     "text": "Cerraste el mensaje y te frustraste, porque era como estar a ciegas otra vez: esperaste semanas por un poco de esperanza y al final volvías a nada. No tenías ningún sospechoso, tus superiores te pedían respuestas y, además, Douglas se había vuelto tu amigo y no querías decepcionarlo."
+    },
+    {
+     "who": "N",
+     "text": "A la semana siguiente decidiste ir a la cabaña del padre de Douglas, tal vez ahí había un documento que no revisaste bien, un trato mal hecho con un cliente, alguien que quiera venganza. Antes de que te fueras recibiste un mensaje de Alina."
+    },
+    {
+     "who": "A",
+     "text": "Primo, tengo una gran noticia que darte."
+    },
+    {
+     "who": "A",
+     "text": "¡Douglas y yo somos novios!"
+    }
+   ],
+   "choices": [
+    {
+     "label": "Felicitarla",
+     "next": "fel"
+    },
+    {
+     "label": "Decirle que es muy pronto",
+     "next": "pronto"
+    }
+   ]
+  },
+  {
+   "id": "fel",
+   "bg": "sala",
+   "chapter": "",
+   "clue": "",
+   "end": "",
+   "next": "",
+   "mood": 0,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "T",
+     "text": "Felicidades, Alina."
+    },
+    {
+     "who": "A",
+     "text": "Gracias. Douglas y yo te queríamos invitar esta noche a cenar para festejar."
+    },
+    {
+     "who": "T",
+     "text": "Lo siento Alina, iré a investigar a la cabaña del padre de Douglas y no sé cuánto tardaré."
+    },
+    {
+     "who": "N",
+     "text": "Alina entiende y te despides de ella para irte a la investigación."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Dirigirse a la cabaña",
+     "next": "cab"
+    }
+   ]
+  },
+  {
+   "id": "pronto",
+   "bg": "sala",
+   "chapter": "",
+   "clue": "",
+   "end": "",
+   "next": "",
+   "mood": 0,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "T",
+     "text": "Felicidades... ¿no crees que es muy pronto?"
+    },
+    {
+     "who": "T",
+     "text": "Apenas han pasado 2 semanas desde que se conocieron."
+    },
+    {
+     "who": "A",
+     "text": "Lo sé, pero... él es diferente."
+    },
+    {
+     "who": "T",
+     "text": "Está bien Alina, te deseo mucha felicidad."
+    },
+    {
+     "who": "A",
+     "text": "Gracias. Douglas y yo te queríamos invitar esta noche a cenar para festejar."
+    },
+    {
+     "who": "T",
+     "text": "Lo siento Alina, iré a investigar a la cabaña del padre de Douglas y no sé cuánto tardaré."
+    },
+    {
+     "who": "N",
+     "text": "Alina entiende y te despides de ella para irte a la investigación."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Dirigirse a la cabaña",
+     "next": "cab"
+    }
+   ]
+  },
+  {
+   "id": "cab",
+   "bg": "cabana",
+   "chapter": "",
+   "clue": "En la cabaña hay un cajón cerrado con llave. Ninguna de las llaves sirve.",
+   "end": "",
+   "next": "",
+   "mood": 0,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "N",
+     "text": "Ya en la cabaña buscaste y leíste archivos, todos solo eran formas de contratos, cartas a amigos, a su esposa, a su hijo, hasta que había un cajón que no se podía abrir. Cuando intentaste forzarlo, Douglas entró y te asustó."
+    },
+    {
+     "who": "T",
+     "text": "¿Douglas? ¿Qué haces aquí?"
+    },
+    {
+     "who": "D",
+     "text": "¿Tú qué haces aquí?"
+    },
+    {
+     "who": "N",
+     "text": "Te pareció extraña la forma en que te lo dijo."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Decirle del cajón para que te lo abriera",
+     "next": "cajA"
+    },
+    {
+     "label": "Preguntar por qué sonaba molesto",
+     "next": "cajB"
+    }
+   ]
+  },
+  {
+   "id": "cajA",
+   "bg": "cabana",
+   "chapter": "",
+   "clue": "",
+   "end": "",
+   "next": "cajC",
+   "mood": 0,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "T",
+     "text": "Vine a investigar un poco, pero encontré este cajón y no puedo abrirlo, tal vez tú puedas hacerlo."
+    },
+    {
+     "who": "D",
+     "text": "¿Por qué quieres abrirlo?"
+    },
+    {
+     "who": "T",
+     "text": "Tal vez..."
+    },
+    {
+     "who": "D",
+     "text": "¿Por qué quieres abrirlo?"
+    },
+    {
+     "who": "T",
+     "text": "Llegué a la conclusión de que pudo haber sido que tu padre tuvo un conflicto con un cliente y este buscara vengarse."
+    },
+    {
+     "who": "T",
+     "text": "Y me preguntaba si no estaría un documento aquí con algo, pero este cajón no abre."
+    },
+    {
+     "who": "N",
+     "text": "Al decirle esto Douglas cambió su actitud por completo."
+    }
+   ],
+   "choices": []
+  },
+  {
+   "id": "cajB",
+   "bg": "cabana",
+   "chapter": "",
+   "clue": "",
+   "end": "",
+   "next": "cajC",
+   "mood": 0,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "T",
+     "text": "¿Por qué pareces molesto con que viniera? ¿Me ocultas algo o no quieres que vea algo?"
+    },
+    {
+     "who": "N",
+     "text": "Al decirle esto Douglas cambió su actitud por completo."
+    }
+   ],
+   "choices": []
+  },
+  {
+   "id": "cajC",
+   "bg": "cabana",
+   "chapter": "",
+   "clue": "",
+   "end": "",
+   "next": "archivo",
+   "mood": 1,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "D",
+     "text": "Entiendo, pero no creo que sea así. En cuanto a ese cajón, me temo que ni siquiera yo tengo la llave: cuando vinieron a investigar se llevaron todo, incluidas las llaves, que son esas que tú tienes."
+    },
+    {
+     "who": "T",
+     "text": "De verdad, es que ya intenté, pero ninguna sirve."
+    },
+    {
+     "who": "D",
+     "text": "Alina me dijo que te invitó a nuestra cena y no aceptaste. Creo que ella estaba muy emocionada de compartir contigo, vamos... un rato."
+    },
+    {
+     "who": "T",
+     "text": "Yo..."
+    },
+    {
+     "who": "D",
+     "text": "A mí también me gustaría que fueras... amigo."
+    },
+    {
+     "who": "N",
+     "text": "Que Douglas te dijera amigo te conmovió, así que aceptaste y dejaste el cajón sin pensarlo."
+    }
+   ],
+   "choices": []
+  },
+  {
+   "id": "archivo",
+   "bg": "sala",
+   "chapter": "",
+   "clue": "Las llaves del cajón las entregó la madre de Douglas, no él.",
+   "end": "",
+   "next": "cabello",
+   "mood": 0,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "N",
+     "text": "Sin embargo, te quedaste con la duda durante toda la cena, así que fuiste a la sala de interrogatorio a buscar los archivos de todas las pruebas y ahí hallaste que Douglas no había entregado ningunas llaves, sino que había sido su madre."
+    },
+    {
+     "who": "N",
+     "text": "Tus dudas aumentaron porque no era la primera vez que tenías esa sensación de que Douglas ocultaba algo, así que decidiste citarlo en el café de siempre para conseguir un cabello suyo."
+    }
+   ],
+   "choices": []
+  },
+  {
+   "id": "cabello",
+   "bg": "cafe",
+   "chapter": "",
+   "clue": "",
+   "end": "",
+   "next": "",
+   "mood": 1,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "N",
+     "text": "Una vez que entraste viste a Douglas y le acariciaste la cabeza, arrancándole un cabello sin decirle y guardándolo en tu bolsillo, a lo que él reaccionó a la defensiva."
+    },
+    {
+     "who": "D",
+     "text": "¿Qué te pasa?"
+    },
+    {
+     "who": "T",
+     "text": "Nada, solo me nació hacerlo. ¿Te molestó?"
+    },
+    {
+     "who": "N",
+     "text": "Douglas volvió a cambiar su expresión."
+    },
+    {
+     "who": "D",
+     "text": "No, es solo que no me agrada que me toquen la cabeza."
+    },
+    {
+     "who": "D",
+     "text": "Pero bueno, ¿qué es lo que querías decirme?"
+    },
+    {
+     "who": "N",
+     "text": "No tenías nada que decirle, así que tendrías que inventarle algo."
+    }
+   ],
+   "choices": [
+    {
+     "label": "Decirle la verdad",
+     "next": "ver"
+    },
+    {
+     "label": "Mentirle",
+     "next": "men"
+    }
+   ]
+  },
+  {
+   "id": "ver",
+   "bg": "cafe",
+   "chapter": "",
+   "clue": "",
+   "end": "",
+   "next": "cabD1",
+   "mood": 1,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "T",
+     "text": "Me descubriste, te quité un cabello."
+    },
+    {
+     "who": "D",
+     "text": "¿Para qué lo quieres?"
+    },
+    {
+     "who": "T",
+     "text": "Solo tenía dudas. Tengo algo que hacer, iré a la cabaña más tarde para abrir el cajón."
+    },
+    {
+     "who": "N",
+     "text": "Douglas no dijo nada, solo te observó hasta que te perdió de vista."
+    },
+    {
+     "who": "N",
+     "text": "La prueba de ADN la mandaste a laboratorio, solo tocaba esperar una semana; sin embargo, la mirada de Douglas fue muy impactante."
+    },
+    {
+     "who": "N",
+     "text": "Sin más, fuiste a la cabaña para abrir ese cajón."
+    }
+   ],
+   "choices": []
+  },
+  {
+   "id": "men",
+   "bg": "cafe",
+   "chapter": "",
+   "clue": "",
+   "end": "",
+   "next": "cabD2",
+   "mood": 1,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "T",
+     "text": "Claro, pero acabo de recordar que hoy vendría uno de mis superiores a verme, debo irme, nos vemos después."
+    },
+    {
+     "who": "N",
+     "text": "Douglas no dijo nada, solo te observó hasta que te perdió de vista."
+    },
+    {
+     "who": "N",
+     "text": "La prueba de ADN la mandaste a laboratorio, solo tocaba esperar una semana; sin embargo, la mirada de Douglas fue muy impactante."
+    },
+    {
+     "who": "N",
+     "text": "Sin más, fuiste a la cabaña para abrir ese cajón."
+    }
+   ],
+   "choices": []
+  },
+  {
+   "id": "cabD1",
+   "bg": "cabana",
+   "chapter": "",
+   "clue": "",
+   "end": "",
+   "next": "paseo",
+   "mood": 1,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "N",
+     "text": "Una vez llegaste y buscaste el cajón, Douglas llegó también. Te sorprendió muchísimo, y más porque su expresión no era como la de antes."
+    },
+    {
+     "who": "T",
+     "text": "¿Qué haces aquí?"
+    },
+    {
+     "who": "D",
+     "text": "Yo venía a disculparme, es que no soy muy afectuoso y se me hizo raro, pero de verdad te aprecio, amigo, y todo lo que haces por mi familia."
+    },
+    {
+     "who": "N",
+     "text": "Douglas se veía muy mal, así que decidiste salir de la cabaña y conversar con él. Incluso caminaron por el sendero «secreto» y después regresaron al pueblo y se despidieron."
+    }
+   ],
+   "choices": []
+  },
+  {
+   "id": "cabD2",
+   "bg": "cabana",
+   "chapter": "",
+   "clue": "",
+   "end": "",
+   "next": "paseo",
+   "mood": 1,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "N",
+     "text": "Una vez llegaste y buscaste el cajón, Douglas llegó también. Te sorprendió muchísimo, y más porque nunca le dijiste que irías a la cabaña."
+    },
+    {
+     "who": "T",
+     "text": "¿Qué haces aquí?"
+    },
+    {
+     "who": "D",
+     "text": "Alina me dijo que estarías aquí."
+    },
+    {
+     "who": "T",
+     "text": "Pero yo no he hablado con Alina."
+    },
+    {
+     "who": "D",
+     "text": "Ah sí, bueno, no hoy, sino que dijo que cuando no estabas en tu oficina venías aquí para investigar, así que deduje que estabas aquí."
+    },
+    {
+     "who": "D",
+     "text": "Yo... me quedé pensando en lo que me dirías, así que vine a verte. En la estación dijeron que tu superior no llegó."
+    },
+    {
+     "who": "T",
+     "text": "Ah, sobre eso, te quería decir que estoy haciendo todo lo posible para resolver el caso de tu padre."
+    },
+    {
+     "who": "D",
+     "text": "¿Solo eso?..."
+    },
+    {
+     "who": "N",
+     "text": "Douglas te miraba fijamente."
+    },
+    {
+     "who": "T",
+     "text": "Sí, solo eso. ¿Por qué no... caminamos? Alina mencionó un sendero, ¿qué tal si me llevas? Dice que tiene buena vista."
+    },
+    {
+     "who": "D",
+     "text": "Claro, vamos."
+    }
+   ],
+   "choices": []
+  },
+  {
+   "id": "paseo",
+   "bg": "sdia",
+   "chapter": "",
+   "clue": "",
+   "end": "",
+   "next": "pueblo2",
+   "mood": 1,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "N",
+     "text": "Caminaron por el sendero, con su buena vista, hasta que se hizo tarde y regresaron al pueblo."
+    }
+   ],
+   "choices": []
+  },
+  {
+   "id": "pueblo2",
+   "bg": "pueblo",
+   "chapter": "",
+   "clue": "",
+   "end": "",
+   "next": "adn2",
+   "mood": 0,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "N",
+     "text": "EN EL PUEBLO"
+    },
+    {
+     "who": "T",
+     "text": "Bueno, se hizo tarde, debo regresar a mi oficina. Nos vemos."
+    },
+    {
+     "who": "N",
+     "text": "Pasaron días y te mantuviste alejado de Douglas. En ocasiones hablabas con Alina y le decías cosas y lugares a donde ibas, a propósito, para ver si Douglas iba a esos lugares; y en efecto, aunque se escondía, tú lo veías, pero fingías que no."
+    }
+   ],
+   "choices": []
+  },
+  {
+   "id": "adn2",
+   "bg": "sala",
+   "chapter": "",
+   "clue": "El ADN bajo las uñas coincide al 99.999% con Carlton Douglas.",
+   "end": "",
+   "next": "apto",
+   "mood": 0,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "N",
+     "text": "Llegó el fin de semana y las pruebas de ADN llegaron a tu oficina, así que abriste el sobre."
+    },
+    {
+     "who": "F",
+     "text": "MUESTRA DE LABORATORIO::Prueba mandada a laboratorio: x/xx/1990\nExpediente: 54862\nPor causa de presunto sospechoso de asesinato\nMuestra de ADN del señor Carlton Douglas\nProbabilidad: 99.999%"
+    },
+    {
+     "who": "N",
+     "text": "Esas noticias te impactaron: habías descubierto al asesino, pero necesitabas pruebas para detenerlo, así que citaste a Alina en tu oficina."
+    },
+    {
+     "who": "A",
+     "text": "Hola primo, ¿por qué llamaste con tanta urgencia?"
+    },
+    {
+     "who": "T",
+     "text": "Necesito que tengas la mente abierta, que me creas y que me escuches... necesito de tu ayuda."
+    },
+    {
+     "who": "A",
+     "text": "Me estás asustando."
+    },
+    {
+     "who": "T",
+     "text": "Es sobre Douglas."
+    },
+    {
+     "who": "A",
+     "text": "¿Qué pasa con él?"
+    },
+    {
+     "who": "T",
+     "text": "Mira esto."
+    },
+    {
+     "who": "N",
+     "text": "Le enseñaste la prueba de laboratorio y ella se sorprendió mucho."
+    },
+    {
+     "who": "A",
+     "text": "No lo puedo creer, no lo entiendo."
+    },
+    {
+     "who": "T",
+     "text": "Lo sé, pero debes escucharme, corres peligro. No sé qué tanto él sepa de ti o de mí. Todo lo que yo te digo, él te lo pregunta, ¿no es así? Lo sé porque me ha estado vigilando. En ocasiones se comporta extraño, ¿lo has notado?"
+    },
+    {
+     "who": "A",
+     "text": "Ahora que lo dices, a veces me mira raro, en ocasiones sonríe y da miedo... pero sobre todo, en su departamento hay un lugar en el que no me deja entrar. Dice que la que le renta se lo prohibió y que no tiene llave. Tal vez... tal vez algo haya ahí."
+    },
+    {
+     "who": "T",
+     "text": "¿Crees que puedas entrar ahí e investigar?"
+    },
+    {
+     "who": "A",
+     "text": "Claro, te llamaré cuando tenga algo."
+    },
+    {
+     "who": "T",
+     "text": "Recuerda no decirle nada a Douglas."
+    },
+    {
+     "who": "A",
+     "text": "Claro, no te preocupes."
+    },
+    {
+     "who": "N",
+     "text": "Alina se va con Douglas mientras tú esperas su llamada."
+    }
+   ],
+   "choices": []
+  },
+  {
+   "id": "apto",
+   "bg": "cuarto",
+   "chapter": "CAPÍTULO 3 · LA VERDAD",
+   "clue": "Douglas investigaba al inspector y a Alina, no a su padre.",
+   "end": "",
+   "next": "",
+   "mood": 1,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "N",
+     "text": "Habían pasado 3 horas desde que Alina se había marchado de tu oficina y no te llamaba, así que decidiste llamarla, pero nunca contestó. Entonces decidiste ir a la casa de Douglas."
+    },
+    {
+     "who": "N",
+     "text": "Una vez dentro entraste a la habitación que dijo Alina y estaba la puerta abierta."
+    },
+    {
+     "who": "T",
+     "text": "Ese soy yo... Alina, Douglas sí estaba investigando, pero no sobre su padre, sino a mí."
+    },
+    {
+     "who": "N",
+     "text": "Te diste cuenta de que Douglas tenía documentos que nunca mostró: fotografías tuyas y de Alina, y ubicaciones de los lugares que investigabas."
+    },
+    {
+     "who": "N",
+     "text": "Sin embargo, Alina no estaba, así que dedujiste que estarían en la cabaña y fuiste ahí. ¿Cómo vas?"
+    }
+   ],
+   "choices": [
+    {
+     "label": "Ir en auto por la carretera, con la grabadora encendida",
+     "next": "bueno"
+    },
+    {
+     "label": "Ir solo y rápido, por el sendero",
+     "next": "malo"
+    }
+   ]
+  },
+  {
+   "id": "bueno",
+   "bg": "carretera",
+   "chapter": "FINAL BUENO",
+   "clue": "",
+   "end": "",
+   "next": "sala2",
+   "mood": 0,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "N",
+     "text": "Ibas manejando por la carretera oscura y tus luces eran lo único que te ayudaba. En eso ves a Alina que sale del bosque corriendo y herida, por lo que frenas, pero te das cuenta de que chocaste con algo."
+    },
+    {
+     "who": "N",
+     "text": "Bajas y miras que es Douglas. Te acercas a Alina."
+    },
+    {
+     "who": "T",
+     "text": "¿Estás bien?"
+    },
+    {
+     "who": "A",
+     "text": "Sí. Llevémoslo a la comisaría antes de que despierte."
+    },
+    {
+     "who": "T",
+     "text": "Bien, vamos."
+    }
+   ],
+   "choices": []
+  },
+  {
+   "id": "sala2",
+   "bg": "sala",
+   "chapter": "",
+   "clue": "",
+   "end": "",
+   "next": "cajon",
+   "mood": 0,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "N",
+     "text": "Una vez que estaban en la sala de interrogatorio, Douglas confesó todo: dijo en dónde estaban las pruebas y la llave del cajón. Así que lo dejaste ahí y regresaste a la cabaña."
+    }
+   ],
+   "choices": []
+  },
+  {
+   "id": "cajon",
+   "bg": "cabana",
+   "chapter": "",
+   "clue": "Evidencia hallada en el cajón: los guantes y la bolsa del asesinato.",
+   "end": "",
+   "next": "hosp",
+   "mood": 0,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "N",
+     "text": "Abriste el cajón y, en efecto, encontraste los guantes y la bolsa con la que Douglas asesinó a su padre, junto con otros objetos más como evidencia."
+    },
+    {
+     "who": "N",
+     "text": "Cuando volviste a la comisaría entregaste todas las pruebas, pero a Douglas no lo podían meter preso ya que padecía de Trastorno Delirante y paranoide de la personalidad, así que lo llevaron a un hospital psiquiátrico y ahí fuiste a verlo."
+    }
+   ],
+   "choices": []
+  },
+  {
+   "id": "hosp",
+   "bg": "hospital",
+   "chapter": "",
+   "clue": "",
+   "end": "FIN",
+   "next": "",
+   "mood": 1,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "N",
+     "text": "Cuando entraste, Douglas sonreía falsamente mientras te observaba."
+    },
+    {
+     "who": "D",
+     "text": "Vaya, inspector, para ser el mejor le llevó tiempo descubrirme."
+    },
+    {
+     "who": "T",
+     "text": "¿Por qué lo hiciste?"
+    },
+    {
+     "who": "D",
+     "text": "¿Por qué lo hice?... yo... no lo sé."
+    },
+    {
+     "who": "N",
+     "text": "Aquello que dijo Douglas te pareció raro, más porque sonaba «sincero», pero entonces él sonrió y habló."
+    },
+    {
+     "who": "D",
+     "text": "¿Cómo lo hice? ¿Quieres saber cómo planeé todo? Bien, te lo diré, porque fuiste mi amigo..."
+    },
+    {
+     "who": "D",
+     "text": "Yo siempre intenté ser un buen hijo, pero ante los demás mi papá nunca estaba satisfecho conmigo. Siempre me decía que era débil, frágil, que solo quería estar en los brazos de mi madre mientras él trabajaba para nosotros. Siempre me tocaba la cabeza y decía que tenía que ser un buen cachorro. Nunca quise ser un perro, así que por años observé sin decir nada. En cuanto me gradué de la universidad, me mudé de casa y ahí fue cuando construí mi plan. Dejé de hablarles y entonces ellos me buscaron. Mi padre quería que fuéramos a cazar, aun cuando yo lo odiaba. Por eso descubrí el sendero, porque ahí huía de él. Ese día llegué y él estaba leyendo, así que sin pensarlo regresé a mi camioneta, tomé los guantes y la bolsa, y lo asfixié hasta que muriera. Sus ojos me miraban con clemencia, clemencia que nunca me dio él mismo."
+    },
+    {
+     "who": "D",
+     "text": "¿Sorprendido? Jaja. Ahora te diré cómo es que evité que me descubrieras."
+    },
+    {
+     "who": "D",
+     "text": "Cuando llegaste y no notaste nada raro no pensaba hacer nada realmente, pero pasaron los días y no ibas, así que decidí fingir ser tu amigo y estar triste. Hasta te conté de mi sueño, que por cierto yo inventé; pensé que así te irías, pero decidiste quedarte, así que necesitaba deshacerme de ti. Por lo que te investigué y me encontré con tu querida prima Alina; la analicé y fingí encontrarla por casualidad en las montañas. Fingí mucho, hasta fingí amarla, pero tú siempre estabas ahí, desconfiando. Aunque le decías a Alina lo que harías, nunca le dijiste de la prueba, así que no pude evitarlo: cuando Alina fue a mi departamento me escondí y cuando estaba por irse la capturé, la llevé a la cabaña y estaba por matarla, pero la observé, me recordaba a mi madre y esa distracción me costó muy caro. La maldita escapó, y luego llegaste tú."
+    },
+    {
+     "who": "D",
+     "text": "Sin embargo, aunque te haya dicho todo a ti, no podrás hacer nada. Me quedaré aquí en este hospital y gozaré de la tranquilidad."
+    },
+    {
+     "who": "T",
+     "text": "¿Estás seguro?"
+    },
+    {
+     "who": "D",
+     "text": "No puedes hacer nada."
+    },
+    {
+     "who": "T",
+     "text": "Todo lo que dijiste está en esta grabadora, así que espero que también te diviertas en la cárcel... hasta nunca, amigo."
+    },
+    {
+     "who": "D",
+     "text": "Qué... no... ¡espera!"
+    },
+    {
+     "who": "N",
+     "text": "Te fuiste, entregaste toda la evidencia y cerraron el caso. Te fuiste del pueblo para un nuevo trabajo."
+    }
+   ],
+   "choices": []
+  },
+  {
+   "id": "malo",
+   "bg": "cabana",
+   "chapter": "FINAL MALO",
+   "clue": "",
+   "end": "",
+   "next": "malo2",
+   "mood": 1,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "N",
+     "text": "Fuiste a la cabaña y la puerta estaba abierta. Cuando entraste viste a Alina sin vida y, cuando ibas a irte, Douglas estaba tras de ti."
+    },
+    {
+     "who": "D",
+     "text": "Qué bueno que te uniste a nosotros, amigo."
+    },
+    {
+     "who": "T",
+     "text": "¿Qué es lo que hiciste, Douglas? Ella te amaba."
+    },
+    {
+     "who": "D",
+     "text": "¿Me amaba? Y entonces, ¿por qué me traicionó? Merecía morir... igual que tú."
+    },
+    {
+     "who": "N",
+     "text": "Douglas y tú comenzaron a pelear, pero él te hirió. Como pudiste, lo pateaste y lo derribaste. Así saliste corriendo hacia el sendero, pero Douglas te perseguía, y tú no conocías bien el lugar; además, estabas herido."
+    }
+   ],
+   "choices": []
+  },
+  {
+   "id": "malo2",
+   "bg": "snoche",
+   "chapter": "",
+   "clue": "",
+   "end": "FIN · FINAL MALO",
+   "next": "",
+   "mood": 1,
+   "noI": 0,
+   "tic": 0,
+   "lines": [
+    {
+     "who": "N",
+     "text": "Cuando llegaste a la cima, al estar oscuro no veías nada. En eso Douglas apareció detrás de ti."
+    },
+    {
+     "who": "D",
+     "text": "Dulces sueños, AMIGO."
+    },
+    {
+     "who": "N",
+     "text": "Dijo eso y te aventó por el acantilado. Así es como moriste."
+    },
+    {
+     "who": "D",
+     "text": "Ja, lo sabía: tú también mentiste."
+    },
+    {
+     "who": "N",
+     "text": "Douglas se marchó del lugar y escondió el cuerpo de Alina, limpió todo y escribió una carta en donde el inspector decía que no había pruebas que determinaran que el señor xxx Douglas había sido asesinado y que cerraba el caso."
+    },
+    {
+     "who": "N",
+     "text": "Así es como no pudiste resolver el caso: te moriste y Douglas siguió, posiblemente, asesinando a quien no estuviera con él."
+    }
+   ],
+   "choices": []
+  }
+ ]
+}
