@@ -1,0 +1,10 @@
+ESPEJO ROTO - prototipo Unity (Capítulo 1)
+
+1. Unity Hub > Add > "Add project from disk" > elige la carpeta EspejoRoto.
+   Recomendado: Unity 2022.3 LTS (Input Manager clásico). Si pide otra versión, acepta "Upgrade".
+2. Abre el proyecto. Crea o abre cualquier escena (sirve la vacía "SampleScene"/Untitled).
+3. Pulsa Play. El juego crea solo cámara, Canvas, menús y diálogos desde Assets/Scripts/EspejoRotoGame.cs.
+   Espacio / Enter / clic = avanzar. Esc = pausa.
+
+Imágenes: Assets/Resources/Espejo (fondos, personajes y retratos). Puedes reemplazarlas conservando el nombre.
+Guion: clase Story dentro de EspejoRotoGame.cs.
