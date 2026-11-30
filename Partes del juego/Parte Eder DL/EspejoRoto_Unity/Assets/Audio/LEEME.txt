@@ -1,0 +1,10 @@
+La música y el tecleo se sintetizan en tiempo real (Assets/Scripts/ProceduralAudio.cs).
+No hace falta ningún archivo aquí.
+
+El HTML original admitía pistas opcionales. Para usar las tuyas, copia en esta carpeta
+archivos .mp3, .ogg o .wav con estos nombres y vuelve a ejecutar el menú
+"Espejo Roto > Construir Escena":
+
+  bgm_investigacion   bgm_oficina   bgm_suspenso   bgm_forense   bgm_revelacion
+
+La pista que tenga archivo reemplaza a su ambiente sintetizado.

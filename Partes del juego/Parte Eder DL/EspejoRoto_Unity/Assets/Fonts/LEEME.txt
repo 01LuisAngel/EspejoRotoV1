@@ -1,0 +1,8 @@
+Opcional (máxima fidelidad tipográfica). El HTML cargaba estas fuentes desde Google Fonts.
+Descárgalas de fonts.google.com y copia aquí los archivos con estos nombres exactos:
+
+  SpecialElite-Regular.ttf        (texto estilo máquina de escribir)
+  CormorantGaramond-SemiBold.ttf  (títulos y nombres)
+
+Después ejecuta "Espejo Roto > Construir Escena".
+Sin ellas, el juego usa las fuentes del sistema (Courier New y Georgia).
